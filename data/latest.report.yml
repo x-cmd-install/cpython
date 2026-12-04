@@ -2,31 +2,31 @@ about:
   description: "The Python programming language"
   license: NOASSERTION
   homepage: https://www.python.org
-  head: 203e49a
+  head: 6ed9dc2
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:58:41Z
+  collectedAt: 2026-12-04T01:40:55Z
 timeline:
   created: 2017-02-10
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 78564
-  watcher: 1698
-  fork: 36494
+  star: 78236
+  watcher: 1696
+  fork: 36507
   release: 0
-  contributor: 3822
-  pullRequest: 81073
-  issue: 79478
+  contributor: 3825
+  pullRequest: 81139
+  issue: 79500
 language:
-  Python: 43636120
-  C: 23992583
+  Python: 43640917
+  C: 23997718
   M4: 308042
-  C++: 302798
+  C++: 303102
   HTML: 187601
   JavaScript: 102513
   Shell: 97425
@@ -46,86 +46,86 @@ language:
   Ruby: 275
   XSLT: 153
   VBScript: 70
-totalBytes: 68908534
+totalBytes: 68918770
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 828
-    openPR: 400
-    closedIssue: 182
-    openIssue: 270
-    commit: 570
+    mergedPR: 800
+    openPR: 389
+    closedIssue: 167
+    openIssue: 272
+    commit: 598
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
-    mergedPR: 2197
-    openPR: 704
-    closedIssue: 622
+    mergedPR: 2196
+    openPR: 705
+    closedIssue: 520
     openIssue: 530
-    commit: 1415
+    commit: 1443
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
-    mergedPR: 3163
-    openPR: 879
-    closedIssue: 886
-    openIssue: 672
-    commit: 2057
+    mergedPR: 3160
+    openPR: 876
+    closedIssue: 874
+    openIssue: 683
+    commit: 2085
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
-    mergedPR: 6850
-    openPR: 1323
-    closedIssue: 1813
-    openIssue: 1055
-    commit: 3953
+    mergedPR: 6861
+    openPR: 1325
+    closedIssue: 1805
+    openIssue: 1067
+    commit: 3981
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
-    mergedPR: 10927
+    mergedPR: 10929
     openPR: 1635
-    closedIssue: 3435
-    openIssue: 1482
-    commit: 6851
+    closedIssue: 3415
+    openIssue: 1487
+    commit: 6879
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
-    mergedPR: 19342
-    openPR: 1985
-    closedIssue: 6947
-    openIssue: 2187
-    commit: 9912
+    mergedPR: 19361
+    openPR: 1989
+    closedIssue: 6943
+    openIssue: 2195
+    commit: 9909
 total:
   release: 0
-  mergedPR: 66752
-  openPR: 2439
-  closedIssue: 72519
-  openIssue: 6959
-  commit: 134626
+  mergedPR: 66805
+  openPR: 2442
+  closedIssue: 72534
+  openIssue: 6966
+  commit: 134649
 ---
 path: /home/runner/.x-repo/github.com/python/cpython
-collectedAt: 2026-12-02T22:01:30Z
+collectedAt: 2026-12-04T01:43:21Z
 loc:
   Python:
-    code: 967890
-    comments: 81087
-    blanks: 158534
+    code: 968054
+    comments: 81035
+    blanks: 158564
     files: 2388
   C:
-    code: 524581
-    comments: 85900
-    blanks: 66438
+    code: 524671
+    comments: 85965
+    blanks: 66462
     files: 493
   ReStructuredText:
-    code: 382475
+    code: 382493
     comments: 0
-    blanks: 155468
-    files: 869
+    blanks: 155470
+    files: 876
   CHeader:
-    code: 336564
-    comments: 19323
-    blanks: 33752
+    code: 336746
+    comments: 19333
+    blanks: 33773
     files: 666
   Json:
     code: 53541
@@ -289,8 +289,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6591
-    blanks: 1951
+    comments: 6644
+    blanks: 1969
     files: 45
   Text:
     code: 0
@@ -303,10 +303,10 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 2340278
-  comments: 320581
-  blanks: 423745
-  files: 5149
+  code: 2340732
+  comments: 320657
+  blanks: 423840
+  files: 5156
 ---
 date: "2026-11-16"
 repo:
