@@ -14,14 +14,14 @@ x install cpython
 
 ## Code insight
 
-Total: **2,329,539** lines of code across **4342** files in the top 5 languages.
+Total: **2,331,368** lines of code across **4357** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 965,928 | 81,033 | 158,239 | 2386 |
-| C | 521,240 | 86,078 | 66,100 | 491 |
-| ReStructuredText | 385,625 | 0 | 156,527 | 765 |
-| CHeader | 331,941 | 19,285 | 33,409 | 665 |
+| Python | 967,375 | 81,252 | 158,480 | 2387 |
+| C | 521,395 | 86,152 | 66,120 | 491 |
+| ReStructuredText | 385,768 | 0 | 156,567 | 779 |
+| CHeader | 332,024 | 19,285 | 33,425 | 665 |
 | Json | 53,541 | 0 | 3 | 35 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 76,889 · **Forks**: 36,114 · **Open issues**: 79,755 · **Contributors**: 3,871
+- **Stars**: 76,908 · **Forks**: 36,121 · **Open issues**: 79,774 · **Contributors**: 3,873
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 67377 · **Open PRs**: 2451 · **Closed issues**: 73017 · **Open issues**: 6738 · **Commits**: 134902
+- **Releases**: 0 · **Merged PRs**: 67451 · **Open PRs**: 2456 · **Closed issues**: 73084 · **Open issues**: 6690 · **Commits**: 134931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 756 | 370 | 174 | 273 | 459 |
-| last60d | 2026-10-22 | 0 | 1848 | 651 | 453 | 483 | 1208 |
-| 90d | 2026-09-22 | 0 | 3168 | 885 | 899 | 706 | 1971 |
-| last180d | 2026-06-24 | 0 | 6737 | 1315 | 1815 | 1076 | 3799 |
-| 360d | 2025-12-26 | 0 | 11094 | 1648 | 3453 | 1487 | 6864 |
-| last720d | 2024-12-31 | 0 | 19717 | 1998 | 7060 | 2169 | 10045 |
+| 30d | 2026-11-22 | 0 | 794 | 381 | 180 | 273 | 498 |
+| last60d | 2026-10-23 | 0 | 1830 | 654 | 435 | 485 | 1247 |
+| 90d | 2026-09-23 | 0 | 3188 | 893 | 905 | 709 | 2010 |
+| last180d | 2026-06-25 | 0 | 6749 | 1318 | 1810 | 1077 | 3838 |
+| 360d | 2025-12-27 | 0 | 11144 | 1654 | 3471 | 1483 | 6903 |
+| last720d | 2025-01-01 | 0 | 19789 | 2004 | 7087 | 2155 | 10069 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cpython lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:07Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:14Z._
